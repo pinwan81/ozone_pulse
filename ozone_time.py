@@ -29,7 +29,7 @@ diameter_in = 3.0e-3        # 初期ビーム径 = 3.0 mm
 w_in = diameter_in / 2      # 初期ビーム半径 = 1.5 mm (x方向はこれに依存)
 
 tau_fwhm = 3.0e-9           # パルス半値全幅 3 ns
-pulse_energy = 1.0e-3       # パルスエネルギー = 1.0 mJ
+pulse_energy = 1.0e-3      # パルスエネルギー = 1.0 mJ
 
 # 焦点パラメータの計算 (y方向のみ集光)
 w0y = (wavelength * f) / (np.pi * w_in)   # 焦点ウエスト半径 y (約 2.82 um)
